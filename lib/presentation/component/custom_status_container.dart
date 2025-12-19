@@ -9,27 +9,34 @@ class CustomStatusContainer extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return  Container(
-      width:MediaQuery.of(context).size.width,
-      height: 200,
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(10),
-        color:Colors.red,
+    return  Padding(
+      padding: const EdgeInsets.all(8.0),
+      child: Container(
+        width:MediaQuery.of(context).size.width,
+        height: 100,
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(10),
+          color:Colors.red,
+        ),
+        child: Padding(
+          padding: const EdgeInsets.all(8.0),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text("Total Spending"),
+              AppText(text:"\$2,291"),
+              Text("+12% from last month"),
+            ],
+
+
+
+
+
+          ),
+        ),
+
+
       ),
-      child: Column(
-        children: [
-          Text("data"),
-          AppText(text:"data"),
-          Text("data"),
-        ],
-
-
-
-
-
-      ),
-
-
     );
   }
 }
